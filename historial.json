@@ -1291,5 +1291,49 @@
   "fase_regimen": "🔴 Reanudación alcista",
   "macro": 24,
   "avisos": []
+ },
+ {
+  "fecha": "2026-11-30",
+  "cierre": 59582.8,
+  "maximo": 60630.7,
+  "minimo": 57842.5,
+  "tendencia": "bajista",
+  "eventos": [],
+  "fear_greed": 12,
+  "noticias": -18,
+  "noticias_crudo": -18,
+  "n_titulares": 106,
+  "narrativas": {
+   "wipe": 1,
+   "fraud": 1
+  },
+  "resiliencia": 2,
+  "sentimiento": -47,
+  "absorcion": 22,
+  "sesgo_multitud": -55,
+  "ratio_long_short": 2.636,
+  "desvio_long_short": -24.1,
+  "fuentes_long_short": [
+   "Bitget",
+   "OKX"
+  ],
+  "funding": 4.750915063983333e-05,
+  "sesgo_expectativas": -34,
+  "escenario": "🟠 PREPARACIÓN — Posible suelo",
+  "confluencias": "suelo 4/5",
+  "giro": [
+   81169.2,
+   "sobre",
+   "CHoCH alcista"
+  ],
+  "continuacion": [
+   55098.5,
+   "bajo",
+   "BOS bajista"
+  ],
+  "regimen": "alcista",
+  "fase_regimen": "🔴 Reanudación alcista",
+  "macro": -4,
+  "avisos": []
  }
 ]
