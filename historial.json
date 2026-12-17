@@ -2024,5 +2024,53 @@
   "avisos": [
    "posicionamiento (ratio de cuentas de un solo exchange: OKX)"
   ]
+ },
+ {
+  "fecha": "2026-12-16",
+  "cierre": 44017.5,
+  "maximo": 45219.8,
+  "minimo": 42482.4,
+  "tendencia": "bajista",
+  "eventos": [],
+  "fear_greed": 8,
+  "noticias": -73,
+  "noticias_crudo": -73,
+  "n_titulares": 100,
+  "narrativas": {
+   "margin call": 1,
+   "extreme fear": 1,
+   "wipe": 3,
+   "lowest since": 1,
+   "collapse": 1
+  },
+  "resiliencia": 3,
+  "sentimiento": -78,
+  "absorcion": -23,
+  "sesgo_multitud": -10,
+  "ratio_long_short": 2.48,
+  "desvio_long_short": -4.5,
+  "fuentes_long_short": [
+   "OKX"
+  ],
+  "funding": 9.067850369333333e-05,
+  "sesgo_expectativas": -36,
+  "escenario": "⚪ Continuación bajista",
+  "confluencias": "suelo 2/5",
+  "giro": [
+   81169.2,
+   "sobre",
+   "CHoCH alcista"
+  ],
+  "continuacion": [
+   40791.6,
+   "bajo",
+   "BOS bajista"
+  ],
+  "regimen": "bajista",
+  "fase_regimen": "🟠 Rebote con miedo",
+  "macro": 8,
+  "avisos": [
+   "posicionamiento (ratio de cuentas de un solo exchange: OKX)"
+  ]
  }
 ]
