@@ -2698,5 +2698,52 @@
   "fase_regimen": "🟠 Rebote con miedo",
   "macro": -39,
   "avisos": []
+ },
+ {
+  "fecha": "2026-12-31",
+  "cierre": 49357.7,
+  "maximo": 51714.2,
+  "minimo": 48832.5,
+  "tendencia": "bajista",
+  "eventos": [
+   "Barrido de máximo"
+  ],
+  "fear_greed": 19,
+  "noticias": -21,
+  "noticias_crudo": -21,
+  "n_titulares": 87,
+  "narrativas": {
+   "lowest since": 1,
+   "fraud": 1,
+   "wipe": 1
+  },
+  "resiliencia": 0,
+  "sentimiento": -42,
+  "absorcion": -30,
+  "sesgo_multitud": -2,
+  "ratio_long_short": 2.367,
+  "desvio_long_short": 2.7,
+  "fuentes_long_short": [
+   "Bitget",
+   "OKX"
+  ],
+  "funding": 4.02933019339e-05,
+  "sesgo_expectativas": -32,
+  "escenario": "🟡 VIGILANCIA — El precio dejó de caer",
+  "confluencias": "suelo 2/5",
+  "giro": [
+   50666.5,
+   "sobre",
+   "CHoCH alcista"
+  ],
+  "continuacion": [
+   42482.4,
+   "bajo",
+   "BOS bajista"
+  ],
+  "regimen": "bajista",
+  "fase_regimen": "🟠 Rebote con miedo",
+  "macro": -60,
+  "avisos": []
  }
 ]
